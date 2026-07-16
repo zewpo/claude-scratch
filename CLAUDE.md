@@ -1,0 +1,20 @@
+# claude-scratch
+
+A scratch repository for exploring Claude Code. Nothing here is production code —
+experiments, throwaway prototypes, and learning exercises all belong here.
+
+## Purpose & conventions
+
+- This repo is a sandbox. Prefer doing over asking; experiments are cheap and disposable.
+- Keep each experiment in its own top-level directory (e.g. `experiments/<name>/`)
+  with a short README explaining what it is.
+- The user (zewpo) is getting familiar with Claude Code and related tooling —
+  explain what you're doing and why, briefly, rather than assuming prior knowledge.
+- Commit and push work to the session branch when it reaches a useful state;
+  sessions are ephemeral, the repo is the persistence layer.
+
+## Structure
+
+- `CLAUDE.md` — this file: project instructions for Claude Code.
+- `.claude/settings.json` — shared Claude Code settings (permissions, hooks).
+- `experiments/` — one directory per experiment (created as needed).
