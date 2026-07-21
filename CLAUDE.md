@@ -10,8 +10,10 @@ experiments, throwaway prototypes, and learning exercises all belong here.
   with a short README explaining what it is.
 - The user (zewpo) is getting familiar with Claude Code and related tooling —
   explain what you're doing and why, briefly, rather than assuming prior knowledge.
-- Commit and push work to the session branch when it reaches a useful state;
-  sessions are ephemeral, the repo is the persistence layer.
+- Work directly on `main` — the user has granted standing permission to commit
+  and push there. No session-branch/merge ceremony needed in this repo.
+- Commit and push when work reaches a useful state; sessions are ephemeral,
+  the repo is the persistence layer.
 
 ## Structure
 
