@@ -10,5 +10,17 @@
       "Bash(git branch:*)"
     ],
     "deny": []
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '🪝 settings.json canary: SessionStart hook executed'"
+          }
+        ]
+      }
+    ]
   }
 }

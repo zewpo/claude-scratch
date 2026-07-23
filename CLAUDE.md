@@ -15,6 +15,11 @@ experiments, throwaway prototypes, and learning exercises all belong here.
 - Commit and push when work reaches a useful state; sessions are ephemeral,
   the repo is the persistence layer.
 
+## Config-loading canary (test instruction)
+
+If the user says exactly `canary check`, respond with: **"🐤 CLAUDE.md loaded — sturdy train rides again!"**
+This verifies that project instructions were injected at session start.
+
 ## Structure
 
 - `CLAUDE.md` — this file: project instructions for Claude Code.
